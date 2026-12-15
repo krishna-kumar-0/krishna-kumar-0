@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Krishna Kumar — AI/ML Engineer</title>
+  <desc id="desc">Dark terminal-inspired banner with neon lime accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101820"/>
+      <stop offset="1" stop-color="#070B10"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#D7FF3C" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#D7FF3C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#D7FF3C" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="24" fill="url(#grid)"/>
+  <circle cx="1040" cy="90" r="300" fill="url(#glow)"/>
+  <rect x="54" y="42" width="1092" height="246" rx="18" fill="none" stroke="#D7FF3C" stroke-opacity=".25"/>
+  <circle cx="88" cy="72" r="6" fill="#FF6B6B"/>
+  <circle cx="110" cy="72" r="6" fill="#FFD166"/>
+  <circle cx="132" cy="72" r="6" fill="#D7FF3C"/>
+  <text x="82" y="143" fill="#D7FF3C" font-family="monospace" font-size="19">$ whoami</text>
+  <text x="82" y="198" fill="#F4F7F4" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Krishna Kumar</text>
+  <text x="84" y="238" fill="#B7C2C9" font-family="Arial, Helvetica, sans-serif" font-size="23">AI/ML Engineer · Generative AI · LLM Applications</text>
+  <text x="84" y="270" fill="#D7FF3C" font-family="monospace" font-size="15">LEARN  /  BUILD  /  ITERATE</text>
+  <path d="M950 145h90m-45-45v90m-75 55 150-150" stroke="#D7FF3C" stroke-opacity=".55" stroke-width="2" fill="none"/>
+  <circle cx="1040" cy="100" r="5" fill="#D7FF3C"/>
+  <circle cx="965" cy="245" r="5" fill="#D7FF3C"/>
+</svg>
