@@ -10,9 +10,6 @@
 <a href="https://github.com/krishna-kumar-0">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="mailto:krishanrraj@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
 
 <br/><br/>
 
@@ -28,7 +25,7 @@
 
 I'm **Krishna Kumar**, a B.Tech Computer Science student specializing in **Artificial Intelligence & Machine Learning** at IILM University (2027).
 
-- 🔭 Currently developing **RegulaAI**, a regulatory compliance copilot using document retrieval and semantic search.
+- 🔭 Building **RegulaAI**, a regulatory compliance copilot, and developing **EvalForge AI**, a platform for tracing and evaluating LLM applications.
 - 🧠 Exploring **Generative AI, LLM applications, RAG, NLP, and Deep Learning**.
 - 🛠️ Interested in taking ML ideas from data preparation to usable applications.
 - 🎯 Working towards a **GenAI / LLM Engineer** role.
@@ -37,12 +34,12 @@ I'm **Krishna Kumar**, a B.Tech Computer Science student specializing in **Artif
 ## `tech_stack` 🧰
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,tensorflow,pytorch,sklearn,flask,streamlit,mysql,git,github,vscode&theme=dark" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,tensorflow,pytorch,sklearn,flask,mysql,git,github,vscode&theme=dark" alt="Technology icons" />
 </p>
 
 **AI / Data:** Machine Learning · Deep Learning · NLP · Pandas · NumPy · Librosa  
 **GenAI / Retrieval:** RAG fundamentals · Sentence Transformers · FAISS · Embeddings · Semantic Search  
-**Tools:** Jupyter Notebook · VS Code · Git · GitHub
+**Tools:** Streamlit · Jupyter Notebook · VS Code · Git · GitHub
 
 ## `featured_work` 🚀
 
@@ -74,7 +71,7 @@ A machine-learning project for identifying customers at risk of churn, with prep
 
 ### House Price Prediction
 
-A regression project focused on feature engineering and model optimization. The project work improved the reported model accuracy from 60% to 76%.
+A regression project focused on feature engineering and model optimization. The project explores improving regression performance using feature engineering and model tuning.
 
 **Stack:** Python · Pandas · Scikit-learn
 
@@ -102,6 +99,22 @@ A voice-based emotion recognition project exploring audio feature extraction and
   <img src="https://streak-stats.demolab.com?user=krishna-kumar-0&hide_border=true&background=0D1117&ring=D7FF3C&fire=D7FF3C&currStreakLabel=D7FF3C&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 </div>
 
+## Contribution City — 3D activity map 🏙️
+
+<p align="center">
+  <img src="assets/city.svg" alt="Isometric 3D contribution city with building heights based on daily GitHub contributions" width="100%" />
+</p>
+
+Daily contributions become buildings in an isometric skyline. More activity means taller towers and brighter rooftops. The city updates automatically from my GitHub contribution calendar.
+
+## Contribution Aquarium — animated fish tank 🐠
+
+<p align="center">
+  <img src="assets/fish-tank.svg" alt="Animated aquarium with swimming fish and daily GitHub contribution tiles" width="100%" />
+</p>
+
+Each tile represents a day of GitHub activity. Fish, bubbles and underwater lighting bring the calendar to life. Both visuals use GitHub's contribution calendar once the first workflow succeeds; until then, the artwork is labeled as a design preview.
+
 ## `contribution_snake` 🐍
 
 <div align="center">
@@ -117,7 +130,6 @@ A voice-based emotion recognition project exploring audio feature extraction and
 I'm always happy to connect with people building in AI, machine learning, and open source.
 
 - **LinkedIn:** [linkedin.com/in/krishna-kumar-74883528a](https://www.linkedin.com/in/krishna-kumar-74883528a/)
-- **Email:** [krishanrraj@gmail.com](mailto:krishanrraj@gmail.com)
 - **GitHub:** [@krishna-kumar-0](https://github.com/krishna-kumar-0)
 
 <div align="center">

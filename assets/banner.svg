@@ -28,4 +28,7 @@
   <path d="M950 145h90m-45-45v90m-75 55 150-150" stroke="#D7FF3C" stroke-opacity=".55" stroke-width="2" fill="none"/>
   <circle cx="1040" cy="100" r="5" fill="#D7FF3C"/>
   <circle cx="965" cy="245" r="5" fill="#D7FF3C"/>
+  <rect x="200" y="127" width="8" height="20" rx="1" fill="#D7FF3C">
+    <animate attributeName="opacity" values="1;1;0;0;1" dur="1.8s" repeatCount="indefinite"/>
+  </rect>
 </svg>

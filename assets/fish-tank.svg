@@ -1,0 +1,489 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-labelledby="title desc">
+<title id="title">Contribution Aquarium</title><desc id="desc">Animated fish swim over a calendar of daily GitHub contribution tiles.</desc>
+<rect x="1" y="1" width="1198" height="448" rx="22" fill="#08151f" stroke="#263847" stroke-width="1.5"/>
+<text x="32" y="33" fill="#5fe6db" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="600" text-anchor="start">K R I S H N A  /  C O N T R I B U T I O N  L A B</text>
+<text x="32" y="65" fill="#f2f7f8" font-family="Inter,Arial,Helvetica,sans-serif" font-size="29" font-weight="700" text-anchor="start">Contribution Aquarium</text>
+<text x="32" y="87" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="13" font-weight="400" text-anchor="start">Swim through a year of code. Each glowing tile is one day of activity.</text>
+<text x="1168" y="42" fill="#5fe6db" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="600" text-anchor="end">DESIGN PREVIEW / NOT LIVE DATA</text>
+<defs>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#103b4d"/><stop offset=".5" stop-color="#0c2739"/><stop offset="1" stop-color="#081b27"/></linearGradient>
+      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7ce9e8" stop-opacity=".13"/><stop offset="1" stop-color="#7ce9e8" stop-opacity="0"/></linearGradient>
+      <clipPath id="tank"><rect x="23" y="105" width="1154" height="298" rx="14"/></clipPath>
+    </defs>
+<rect x="23" y="105" width="1154" height="298" rx="14" fill="url(#water)" stroke="#286672" stroke-width="1.5"/>
+<g clip-path="url(#tank)">
+<path d="M50 105 L230 105 L490 375 L335 375Z M370 105L460 105L755 375L650 375Z M840 105L940 105L1130 370L1020 370Z" fill="url(#beam)"/>
+<path d="M24 118 Q105 109 185 118 T345 118 T505 118 T665 118 T825 118 T985 118 T1177 118" fill="none" stroke="#84e5e5" opacity=".45" stroke-width="1.5"/>
+<rect x="110.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="110.0" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="110.0" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="153" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="222" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="245" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="128.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="153" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="147.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="166.4" y="291" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="153" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="222" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="185.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="204.0" y="291" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="222.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="153" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="241.6" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="260.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="176" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="199" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="245" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="279.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="298.0" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="316.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="153" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="199" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="268" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="335.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="268" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="354.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="222" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="373.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="176" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="392.0" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="153" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="410.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="199" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="245" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="429.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="176" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="448.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="153" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="467.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="199" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="486.0" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="176" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="222" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="245" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="504.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="199" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="245" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="523.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="199" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="245" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="542.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="153" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="176" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="199" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="222" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="561.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="176" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="580.0" y="291" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="222" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="598.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="153" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="617.6" y="291" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="222" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="636.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="153" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="176" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="199" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="245" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="655.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="176" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="674.0" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="153" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="222" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="692.8" y="291" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="199" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="245" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="711.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="176" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="222" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="730.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="176" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="199" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="245" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="749.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="153" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="222" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="245" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="768.0" y="291" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="153" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="199" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="786.8" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="245" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="805.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="222" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="268" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="824.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="199" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="843.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="153" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="222" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="862.0" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="176" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="222" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="880.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="153" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="199" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="899.6" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="199" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="222" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="245" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="268" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="918.4" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="176" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="199" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="222" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="937.2" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="222" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="956.0" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="176" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="245" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="268" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="974.8" y="291" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="245" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="993.6" y="291" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="153" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="199" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="222" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1012.4" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="176" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="199" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="245" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1031.2" y="291" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="153" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="176" width="15" height="17" rx="3" fill="#1d797e" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="199" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="268" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1050.0" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="176" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="199" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1068.8" y="291" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1087.6" y="153" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1087.6" y="176" width="15" height="17" rx="3" fill="#c5f582" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1087.6" y="199" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1087.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>Illustrative tile (not live data)</title></rect>
+<rect x="1087.6" y="245" width="15" height="17" rx="3" fill="#30a49b" opacity="0.82"><title>Illustrative tile (not live data)</title></rect>
+<text x="90" y="166" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">S</text>
+<text x="90" y="189" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">M</text>
+<text x="90" y="212" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">T</text>
+<text x="90" y="235" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">W</text>
+<text x="90" y="258" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">T</text>
+<text x="90" y="281" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">F</text>
+<text x="90" y="304" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">S</text>
+<path d="M20 376Q165 359 300 380T570 380T850 374T1180 372V405H20Z" fill="#163b40"/>
+<path d="M20 389Q180 373 350 390T700 388T1180 382V405H20Z" fill="#235057"/>
+<ellipse cx="32" cy="394" rx="3" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="68" cy="397" rx="4" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="104" cy="400" rx="5" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="140" cy="394" rx="6" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="176" cy="397" rx="3" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="212" cy="400" rx="4" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="248" cy="394" rx="5" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="284" cy="397" rx="6" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="320" cy="400" rx="3" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="356" cy="394" rx="4" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="392" cy="397" rx="5" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="428" cy="400" rx="6" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="464" cy="394" rx="3" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="500" cy="397" rx="4" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="536" cy="400" rx="5" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="572" cy="394" rx="6" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="608" cy="397" rx="3" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="644" cy="400" rx="4" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="680" cy="394" rx="5" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="716" cy="397" rx="6" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="752" cy="400" rx="3" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="788" cy="394" rx="4" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="824" cy="397" rx="5" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="860" cy="400" rx="6" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="896" cy="394" rx="3" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="932" cy="397" rx="4" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="968" cy="400" rx="5" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="1004" cy="394" rx="6" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="1040" cy="397" rx="3" ry="2" fill="#53676a" opacity=".6"/>
+<ellipse cx="1076" cy="400" rx="4" ry="3" fill="#53676a" opacity=".6"/>
+<ellipse cx="1112" cy="394" rx="5" ry="1" fill="#53676a" opacity=".6"/>
+<ellipse cx="1148" cy="397" rx="6" ry="2" fill="#53676a" opacity=".6"/>
+<path d="M46 397 Q32 351.4 51 321 Q68 365.08 46 397" fill="#2c7772" opacity=".85"/>
+<path d="M51 397 Q71 352.92 58 336.2" fill="none" stroke="#55a79a" stroke-width="3" stroke-linecap="round"/>
+<path d="M70 397 Q56 364.6 75 343 Q92 374.32 70 397" fill="#2c7772" opacity=".85"/>
+<path d="M75 397 Q95 365.68 82 353.8" fill="none" stroke="#55a79a" stroke-width="3" stroke-linecap="round"/>
+<path d="M1160 397 Q1146 353.2 1165 324 Q1182 366.34 1160 397" fill="#2c7772" opacity=".85"/>
+<path d="M1165 397 Q1185 354.66 1172 338.6" fill="none" stroke="#55a79a" stroke-width="3" stroke-linecap="round"/>
+<path d="M1133 397 Q1119 368.2 1138 349 Q1155 376.84 1133 397" fill="#2c7772" opacity=".85"/>
+<path d="M1138 397 Q1158 369.16 1145 358.6" fill="none" stroke="#55a79a" stroke-width="3" stroke-linecap="round"/>
+<path d="M1070 397 Q1056 380.2 1075 369 Q1092 385.24 1070 397" fill="#2c7772" opacity=".85"/>
+<path d="M1075 397 Q1095 380.76 1082 374.6" fill="none" stroke="#55a79a" stroke-width="3" stroke-linecap="round"/>
+<path d="M260 397 Q246 377.8 265 365 Q282 383.56 260 397" fill="#2c7772" opacity=".85"/>
+<path d="M265 397 Q285 378.44 272 371.4" fill="none" stroke="#55a79a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="48" cy="342" r="2" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="7s" begin="-0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="7s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="127" cy="352" r="3" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="8s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="8s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="206" cy="362" r="4" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="9s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="9s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="285" cy="372" r="5" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="10s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="10s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="364" cy="342" r="2" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="11s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="11s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="443" cy="352" r="3" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="12s" begin="-5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="12s" begin="-5s" repeatCount="indefinite"/></circle>
+<circle cx="522" cy="362" r="4" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="7s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="7s" begin="-6s" repeatCount="indefinite"/></circle>
+<circle cx="601" cy="372" r="5" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="8s" begin="-0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="8s" begin="-0s" repeatCount="indefinite"/></circle>
+<circle cx="680" cy="342" r="2" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="9s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="9s" begin="-1s" repeatCount="indefinite"/></circle>
+<circle cx="759" cy="352" r="3" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="10s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="10s" begin="-2s" repeatCount="indefinite"/></circle>
+<circle cx="838" cy="362" r="4" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="11s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="11s" begin="-3s" repeatCount="indefinite"/></circle>
+<circle cx="917" cy="372" r="5" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="12s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="12s" begin="-4s" repeatCount="indefinite"/></circle>
+<circle cx="996" cy="342" r="2" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="7s" begin="-5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="7s" begin="-5s" repeatCount="indefinite"/></circle>
+<circle cx="1075" cy="352" r="3" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="8s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="8s" begin="-6s" repeatCount="indefinite"/></circle>
+<circle cx="50" cy="362" r="4" fill="none" stroke="#8feee9" opacity=".25"><animateTransform attributeName="transform" type="translate" values="0 0;5 -210" dur="9s" begin="-0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.65;0" dur="9s" begin="-0s" repeatCount="indefinite"/></circle>
+<g transform="translate(135 247)"><g>
+      <animateMotion path="M0 0 C240 -64 760 -90 935 -30 C1050 50 540 100 200 70 C60 60 -20 26 0 0 Z" dur="27s" begin="-2s" rotate="auto" repeatCount="indefinite"/>
+      <g transform="scale(0.85)">
+        <ellipse cx="-3" cy="0" rx="34" ry="19" fill="#efc66c" opacity=".12"/>
+        <path d="M-20 0 L-38 -14 L-36 0 L-38 14 Z" fill="#e0915c"><animate attributeName="opacity" values=".75;1;.75" dur=".7s" repeatCount="indefinite"/></path>
+        <path d="M-25 0 Q-7 -21 10 -12 Q25 -6 28 0 Q23 12 10 13 Q-7 20 -25 0Z" fill="#efc66c" stroke="#e0915c" stroke-width="1"/>
+        <path d="M-4 -9 Q-13 -23 -20 -10 L-9 -2Z" fill="#e0915c" opacity=".7"/>
+        <path d="M-3 3 Q2 13 11 5 L5 0Z" fill="#e0915c" opacity=".8"/>
+        <circle cx="17" cy="-3" r="4" fill="#f6fdff"/><circle cx="18" cy="-3" r="2" fill="#0a1822"/>
+        <path d="M24 3h3" stroke="#071b25" stroke-width="1.2" stroke-linecap="round"/>
+      </g></g></g>
+<g transform="translate(1060 316)"><g>
+      <animateMotion path="M0 0 C-240 -40 -800 70 -950 -55 C-1010 -120 -400 -115 -120 -55 C-35 -35 15 -16 0 0 Z" dur="31s" begin="-14s" rotate="auto" repeatCount="indefinite"/>
+      <g transform="scale(0.68)">
+        <ellipse cx="-3" cy="0" rx="34" ry="19" fill="#70dedc" opacity=".12"/>
+        <path d="M-20 0 L-38 -14 L-36 0 L-38 14 Z" fill="#3c9eaf"><animate attributeName="opacity" values=".75;1;.75" dur=".7s" repeatCount="indefinite"/></path>
+        <path d="M-25 0 Q-7 -21 10 -12 Q25 -6 28 0 Q23 12 10 13 Q-7 20 -25 0Z" fill="#70dedc" stroke="#3c9eaf" stroke-width="1"/>
+        <path d="M-4 -9 Q-13 -23 -20 -10 L-9 -2Z" fill="#3c9eaf" opacity=".7"/>
+        <path d="M-3 3 Q2 13 11 5 L5 0Z" fill="#3c9eaf" opacity=".8"/>
+        <circle cx="17" cy="-3" r="4" fill="#f6fdff"/><circle cx="18" cy="-3" r="2" fill="#0a1822"/>
+        <path d="M24 3h3" stroke="#071b25" stroke-width="1.2" stroke-linecap="round"/>
+      </g></g></g>
+<g transform="translate(385 124)"><g>
+      <animateMotion path="M0 0 C170 -5 580 -5 680 60 C700 90 400 170 110 120 C-30 90 -50 10 0 0 Z" dur="22s" begin="-8s" rotate="auto" repeatCount="indefinite"/>
+      <g transform="scale(0.56)">
+        <ellipse cx="-3" cy="0" rx="34" ry="19" fill="#f296b4" opacity=".12"/>
+        <path d="M-20 0 L-38 -14 L-36 0 L-38 14 Z" fill="#b962a0"><animate attributeName="opacity" values=".75;1;.75" dur=".7s" repeatCount="indefinite"/></path>
+        <path d="M-25 0 Q-7 -21 10 -12 Q25 -6 28 0 Q23 12 10 13 Q-7 20 -25 0Z" fill="#f296b4" stroke="#b962a0" stroke-width="1"/>
+        <path d="M-4 -9 Q-13 -23 -20 -10 L-9 -2Z" fill="#b962a0" opacity=".7"/>
+        <path d="M-3 3 Q2 13 11 5 L5 0Z" fill="#b962a0" opacity=".8"/>
+        <circle cx="17" cy="-3" r="4" fill="#f6fdff"/><circle cx="18" cy="-3" r="2" fill="#0a1822"/>
+        <path d="M24 3h3" stroke="#071b25" stroke-width="1.2" stroke-linecap="round"/>
+      </g></g></g>
+</g>
+<text x="32" y="427" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Illustrative data only • Run GitHub Actions to populate your actual contribution calendar.</text>
+<rect x="982" y="416" width="12" height="12" rx="2" fill="#1d797e"/>
+<text x="1000" y="427" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Less</text>
+<rect x="1048" y="416" width="12" height="12" rx="2" fill="#c5f582"/>
+<text x="1066" y="427" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">More activity</text>
+</svg>
