@@ -1,0 +1,43 @@
+name: Generate 3D City and Fish Tank
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/generate_profile.py'
+      - '.github/workflows/generate-visuals.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-visuals
+  cancel-in-progress: false
+
+jobs:
+  visuals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate assets from real contribution calendar
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/generate_profile.py --login "${{ github.repository_owner }}"
+      - name: Commit updated graphics if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/city.svg assets/fish-tank.svg
+          if git diff --cached --quiet; then
+            echo "Visuals are already current."
+            exit 0
+          fi
+          git commit -m "chore: refresh contribution city and aquarium"
+          git push origin HEAD:${{ github.event.repository.default_branch }}
