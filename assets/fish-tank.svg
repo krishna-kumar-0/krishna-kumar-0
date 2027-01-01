@@ -383,6 +383,7 @@
 <rect x="1087.6" y="199" width="15" height="17" rx="3" fill="#60d5b7" opacity="0.82"><title>2026-12-29: 2 contributions</title></rect>
 <rect x="1087.6" y="222" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>2026-12-30: 0 contributions</title></rect>
 <rect x="1087.6" y="245" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>2026-12-31: 0 contributions</title></rect>
+<rect x="1087.6" y="268" width="15" height="17" rx="3" fill="#173a49" opacity="0.75"><title>2027-01-01: 0 contributions</title></rect>
 <text x="90" y="166" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">S</text>
 <text x="90" y="189" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">M</text>
 <text x="90" y="212" fill="#80b3bb" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="400" text-anchor="end">T</text>
@@ -485,7 +486,7 @@
         <path d="M24 3h3" stroke="#071b25" stroke-width="1.2" stroke-linecap="round"/>
       </g></g></g>
 </g>
-<text x="32" y="427" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">28 Dec 2025 — 31 Dec 2026  •  GitHub contribution calendar</text>
+<text x="32" y="427" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">28 Dec 2025 — 01 Jan 2027  •  GitHub contribution calendar</text>
 <rect x="982" y="416" width="12" height="12" rx="2" fill="#1d797e"/>
 <text x="1000" y="427" fill="#96a7b3" font-family="Inter,Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start">Less</text>
 <rect x="1048" y="416" width="12" height="12" rx="2" fill="#c5f582"/>
